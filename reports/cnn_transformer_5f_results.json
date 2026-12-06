@@ -1,0 +1,162 @@
+{
+  "branch": "5-Finger Multi-Scale CNN + Transformer (Kaya 2018)",
+  "split_mode": "5-Fold Per-Subject Trial CV",
+  "mean_train_acc": 0.890701599929095,
+  "mean_test_acc": 0.5075716875246945,
+  "mean_macro_f1": 0.501775997318178,
+  "mean_latency_ms": 2.0536810764316527,
+  "subjects": [
+    {
+      "subject_file": "5F-SubjectA-160405-5St-SGLHand.mat",
+      "n_trials": 959,
+      "train_acc": 0.9502118644067796,
+      "test_acc": 0.6621564136125654,
+      "macro_f1": 0.654494081659571,
+      "latency_ms": 1.079407516359124
+    },
+    {
+      "subject_file": "5F-SubjectA-160408-5St-SGLHand-HFREQ.mat",
+      "n_trials": 940,
+      "train_acc": 0.7422872340425533,
+      "test_acc": 0.18191489361702126,
+      "macro_f1": 0.17644870561069054,
+      "latency_ms": 1.5061891489340076
+    },
+    {
+      "subject_file": "5F-SubjectB-151110-5St-SGLHand.mat",
+      "n_trials": 958,
+      "train_acc": 0.9154503150520321,
+      "test_acc": 0.3674574607329843,
+      "macro_f1": 0.36190304624630126,
+      "latency_ms": 2.7412323173026865
+    },
+    {
+      "subject_file": "5F-SubjectB-160309-5St-SGLHand-HFREQ.mat",
+      "n_trials": 935,
+      "train_acc": 0.8991978609625668,
+      "test_acc": 0.4213903743315508,
+      "macro_f1": 0.4156449272151043,
+      "latency_ms": 2.630289304812945
+    },
+    {
+      "subject_file": "5F-SubjectB-160311-5St-SGLHand-HFREQ.mat",
+      "n_trials": 959,
+      "train_acc": 0.906152555953933,
+      "test_acc": 0.44632417102966837,
+      "macro_f1": 0.4380097966937023,
+      "latency_ms": 1.8187832378916753
+    },
+    {
+      "subject_file": "5F-SubjectB-160316-5St-SGLHand.mat",
+      "n_trials": 959,
+      "train_acc": 0.9267410908300739,
+      "test_acc": 0.5109620418848168,
+      "macro_f1": 0.5033136910678953,
+      "latency_ms": 1.052489019417278
+    },
+    {
+      "subject_file": "5F-SubjectC-151204-5St-SGLHand.mat",
+      "n_trials": 958,
+      "train_acc": 0.9420661694370593,
+      "test_acc": 0.6148560209424083,
+      "macro_f1": 0.6127872600301509,
+      "latency_ms": 2.426477472733061
+    },
+    {
+      "subject_file": "5F-SubjectC-160429-5St-SGLHand-HFREQ.mat",
+      "n_trials": 941,
+      "train_acc": 0.959619324121952,
+      "test_acc": 0.6716368344027919,
+      "macro_f1": 0.6684751603832261,
+      "latency_ms": 1.6272550720475032
+    },
+    {
+      "subject_file": "5F-SubjectE-160321-5St-SGLHand-HFREQ.mat",
+      "n_trials": 956,
+      "train_acc": 0.9006299832323854,
+      "test_acc": 0.5763634380453752,
+      "macro_f1": 0.5725931079022855,
+      "latency_ms": 3.8261937849059935
+    },
+    {
+      "subject_file": "5F-SubjectE-160415-5St-SGLHand-HFREQ.mat",
+      "n_trials": 946,
+      "train_acc": 0.968554164657203,
+      "test_acc": 0.6850292397660819,
+      "macro_f1": 0.6795631105031144,
+      "latency_ms": 3.2128025263161604
+    },
+    {
+      "subject_file": "5F-SubjectE-160429-5St-SGLHand-HFREQ.mat",
+      "n_trials": 946,
+      "train_acc": 0.913851320654491,
+      "test_acc": 0.5729824561403509,
+      "macro_f1": 0.5666061642276919,
+      "latency_ms": 3.399099619603645
+    },
+    {
+      "subject_file": "5F-SubjectF-151027-5St-SGLHand.mat",
+      "n_trials": 957,
+      "train_acc": 0.9553302957388352,
+      "test_acc": 0.5673429319371728,
+      "macro_f1": 0.5626235414337979,
+      "latency_ms": 2.953182286212659
+    },
+    {
+      "subject_file": "5F-SubjectF-160209-5St-SGLHand.mat",
+      "n_trials": 958,
+      "train_acc": 0.8556799575164845,
+      "test_acc": 0.43736910994764394,
+      "macro_f1": 0.4317234567475151,
+      "latency_ms": 1.7090956686239576
+    },
+    {
+      "subject_file": "5F-SubjectF-160210-5St-SGLHand-HFREQ.mat",
+      "n_trials": 959,
+      "train_acc": 0.9097919382877009,
+      "test_acc": 0.5401396160558465,
+      "macro_f1": 0.5364165528690561,
+      "latency_ms": 2.4450896378682705
+    },
+    {
+      "subject_file": "5F-SubjectG-160413-5St-SGLHand-HFREQ.mat",
+      "n_trials": 946,
+      "train_acc": 0.7322964500639534,
+      "test_acc": 0.4650570871623502,
+      "macro_f1": 0.458779093277302,
+      "latency_ms": 1.069530725142892
+    },
+    {
+      "subject_file": "5F-SubjectG-160428-5St-SGLHand-HFREQ.mat",
+      "n_trials": 955,
+      "train_acc": 0.7497382198952879,
+      "test_acc": 0.46387434554973817,
+      "macro_f1": 0.4577350006390593,
+      "latency_ms": 0.9343538219948769
+    },
+    {
+      "subject_file": "5F-SubjectH-160804-5St-SGLHand-HFREQ.mat",
+      "n_trials": 922,
+      "train_acc": 0.8733784881946514,
+      "test_acc": 0.36878965922444185,
+      "macro_f1": 0.36624994130207866,
+      "latency_ms": 1.4448743531141413
+    },
+    {
+      "subject_file": "5F-SubjectI-160719-5St-SGLHand-HFREQ.mat",
+      "n_trials": 959,
+      "train_acc": 0.9301326189700131,
+      "test_acc": 0.5692899214659686,
+      "macro_f1": 0.5606698215544406,
+      "latency_ms": 1.1949155622828282
+    },
+    {
+      "subject_file": "5F-SubjectI-160723-5St-SGLHand-HFREQ.mat",
+      "n_trials": 958,
+      "train_acc": 0.8922205466348494,
+      "test_acc": 0.5209260471204189,
+      "macro_f1": 0.5097074896823988,
+      "latency_ms": 1.948679376637682
+    }
+  ]
+}
