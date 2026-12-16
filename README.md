@@ -10,7 +10,7 @@ A single unified FastAPI + Bioluminescent Lab prototype combining:
 
 ## Run the Unified Prototype
 ```powershell
-cd "C:\Users\Vijval Goud\Downloads\neuromove_combined"
+cd "C:\your destination"
 python -m backend.main
 ```
 Open http://127.0.0.1:8000 in your browser.
